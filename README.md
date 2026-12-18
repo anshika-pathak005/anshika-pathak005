@@ -69,6 +69,15 @@ I build end-to-end web applications, combining thoughtful frontend experiences w
 </tr>
 
 <tr>
+<td><b>Desktop Development</b></td>
+<td>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python"/>
+  <img src="https://img.shields.io/badge/CustomTkinter-3776AB?style=flat" height="28" alt="CustomTkinter" title="CustomTkinter"/>
+  <img src="https://img.shields.io/badge/PyWebView-3776AB?style=flat" height="28" alt="PyWebView" title="PyWebView"/>
+</td>
+</tr>
+
+<tr>
 <td><b>Tools &amp; Platforms</b></td>
 <td>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git"/>
